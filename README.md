@@ -9,6 +9,10 @@
 
 設計の詳細は [docs/](./docs/README.md) を参照してください。
 
+# 画面
+<img width="767" height="803" alt="画像1" src="https://github.com/user-attachments/assets/043ce541-3060-4efe-b5f3-edbfa4f13842" />
+
+
 ## 構成
 
 ```
